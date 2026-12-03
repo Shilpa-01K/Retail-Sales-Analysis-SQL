@@ -90,3 +90,16 @@ Retail-Sales-Analysis-SQL/
 
 ## Project Objective
 The objective of this project is to demonstrate practical SQL-based data analysis skills and derive meaningful business insights from retail sales data.
+## Project Screenshots
+
+The following screenshots show the SQL analysis and query results.
+
+1. Overall Business Performance
+2. Data Quality Checks
+3. Regional Sales Analysis
+4. Category Performance
+5. Top Products Analysis
+6. Customer Analysis
+7. Executive Summary
+
+View all screenshots in the [Screenshots folder](Screenshots/).
