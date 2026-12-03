@@ -94,12 +94,32 @@ The objective of this project is to demonstrate practical SQL-based data analysi
 
 The following screenshots show the SQL analysis and query results.
 
-1. Overall Business Performance
-2. Data Quality Checks
-3. Regional Sales Analysis
-4. Category Performance
-5. Top Products Analysis
-6. Customer Analysis
-7. Executive Summary
 
-View all screenshots in the [Screenshots folder](Screenshots/).
+### 1. Overall Business Performance
+
+![Overall Business Performance](Screenshots/01_Over%20all%20Business%20Performance.png)
+
+### 2. Data Quality Checks
+
+![Data Quality Checks](Screenshots/02_Data%20Quality%20Check.png)
+
+### 3. Regional Sales Performance
+
+![Regional Sales Performance](Screenshots/03_Regional%20Sales%20Performance.png)
+
+### 4. Category and Product Analysis
+
+![Category and Product Analysis](Screenshots/04_Category_Product_Analysis.png)
+
+### 5. Monthly Sales Trend
+
+![Monthly Sales Trend](Screenshots/05_Monthly%20Sales%20Trend.png)
+
+### 6. Customer Analysis
+
+![Customer Analysis](Screenshots/06_Customer%20Analysis.png)
+
+### 7. Executive Summary
+
+![Executive Summary](Screenshots/07_Executive%20Summary.png)
+
