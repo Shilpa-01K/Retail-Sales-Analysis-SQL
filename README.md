@@ -78,7 +78,6 @@ Retail-Sales-Analysis-SQL/
 │   ├── 06_Sales_Trends_and_Growth.sql
 │   └── 07_Executive_Summary.sql
 │
-│
 └── README.md
 ```
 
