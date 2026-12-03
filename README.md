@@ -63,8 +63,7 @@ The project demonstrates practical SQL skills through data quality checks, explo
 
 ## Project Structure
 
-```text
-Retail-Sales-Analysis-SQL/
+Retail_Sales_Analysis_SQL/
 │
 ├── Dataset/
 │   └── retail_sales_portfolio_dataset.csv
@@ -78,8 +77,9 @@ Retail-Sales-Analysis-SQL/
 │   ├── 06_Sales_Trends_and_Growth.sql
 │   └── 07_Executive_Summary.sql
 │
+├── Screenshots/
+│
 └── README.md
-```
 
 ## How to Run the Project
 1. Download or clone this repository.
